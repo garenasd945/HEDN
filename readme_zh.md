@@ -1,6 +1,6 @@
 
 # HEDN  
-[English](./readme.md) | [简体中文](./readme_zh.md)
+[English](./README.md) | [简体中文](./README_zh.md)
 
 ## 概述
 
@@ -132,5 +132,19 @@ python cross_dataset.py
 
 ```bash
 python run.py
+```
+
+## 引用
+
+如果你认为我们的工作对您所有帮助，请引用：
+
+```bibtex
+@article{wang2026hedn,
+  title={HEDN: A Hard-Easy Dual Network with Source Reliability Assessment for Cross-Subject EEG Emotion Recognition},
+  author={Wang, Qiang and Yang, Liying and Song, Jiayun and Bai, Yifan and Du, Jingtao},
+  journal={IEEE Journal of Biomedical and Health Informatics},
+  year={2026},
+  publisher={IEEE}
+}
 ```
 
