@@ -87,8 +87,8 @@ pip install -r requirements.txt
 Download the SEED, SEED-IV, and DEAP datasets from their official sources. Then, update the path configurations in `hedn.yaml`:
 
 ```yaml
-seed3_path: "/path/to/your/SEED/Preprocessed_EEG"
-seed4_path: "/path/to/your/SEED-IV/eeg_raw_data"
+seed3_path: "/path/to/your/SEED/ExtractedFeatures"
+seed4_path: "/path/to/your/SEED-IV/eeg_feature_smooth"
 deap_path: "/path/to/your/DEAP/"
 ```
 

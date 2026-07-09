@@ -89,8 +89,8 @@ pip install -r requirements.txt
 
 ```yaml
 # ...other parameters...
-seed4_path: "/path/to/your/SEED-IV/eeg_raw_data"
-seed3_path: "/path/to/your/SEED/Preprocessed_EEG"
+seed4_path: "/path/to/your/SEED-IV/eeg_feature_smooth"
+seed3_path: "/path/to/your/SEED/ExtractedFeatures"
 deap_path: "/path/to/your/DEAP/"
 # ...other parameters...
 ```
